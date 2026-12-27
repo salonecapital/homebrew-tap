@@ -9,6 +9,10 @@ brew install salonecapital/tap/speedlead
 speedlead --version
 ```
 
+If Homebrew asks for approval, review the [formula](Formula/speedlead.rb), run `brew trust --formula salonecapital/tap/speedlead`, then repeat the install command.
+
+To run the [standalone script](https://speedlead.app/speedlead.mjs) with Node.js 22 or later, use `node speedlead.mjs --help`.
+
 ## Search
 
 ```sh
