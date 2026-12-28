@@ -24,4 +24,5 @@ jobs:
           fi
           brew install salonecapital/tap/speedlead
           brew test salonecapital/tap/speedlead
-          cmp cli/speedlead.mjs "$(command -v speedlead)"
+          # Homebrew pins the shebang to its Node installation during packaging.
+          diff -u <(tail -n +2 cli/speedlead.mjs) <(tail -n +2 "$(command -v speedlead)")
