@@ -1,0 +1,27 @@
+name: Test Homebrew formula
+on:
+  push:
+    paths:
+      - "Formula/**"
+      - "cli/**"
+      - ".github/workflows/test.yml"
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install and test this revision of the formula
+        run: |
+          brew tap salonecapital/tap "$GITHUB_WORKSPACE"
+          if brew command trust >/dev/null 2>&1; then
+            brew trust --formula salonecapital/tap/speedlead
+          fi
+          brew install salonecapital/tap/speedlead
+          brew test salonecapital/tap/speedlead
+          cmp cli/speedlead.mjs "$(command -v speedlead)"

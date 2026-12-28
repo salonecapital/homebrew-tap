@@ -1,6 +1,6 @@
 class Speedlead < Formula
   desc "Search the Speedlead commercial services directory in English or Spanish"
-  homepage "https://speedlead.app/developers"
+  homepage "https://speedlead.app/cli"
   url "https://raw.githubusercontent.com/salonecapital/homebrew-tap/v1.0.0/cli/speedlead.mjs"
   version "1.0.0"
   sha256 "2de9739ea47b804c6374a624cf30c65f15aef9185edbc3afa55bac71613f31cc"

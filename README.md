@@ -1,6 +1,6 @@
 # Speedlead CLI
 
-The official Homebrew tap for [Speedlead](https://speedlead.app), a bilingual US commercial services directory operated by Salone Capital.
+Install the [Speedlead CLI](https://speedlead.app/cli) from this official Homebrew tap to search the [Speedlead local service directory for commercial trades](https://speedlead.app). Results include service areas and quote links in English or Spanish.
 
 ## Install
 
@@ -25,4 +25,4 @@ Search is free and requires no account. The CLI prints JSON to standard output. 
 
 For optional per-key usage counters, run `speedlead --generate-key` in a private terminal. Store the returned key in `SPEEDLEAD_API_KEY` in your secret manager. Keys expire after 30 days and only work for directory searches. Never check keys into source control.
 
-Run `speedlead --help` for all options. See the [API documentation](https://speedlead.app/docs) and [OpenAPI schema](https://speedlead.app/openapi.json) for limits and versioning. The CLI uses API v1 and cannot submit leads or place calls.
+Run `speedlead --help` for all options. See the [API documentation](https://speedlead.app/docs), [MCP server guide](https://speedlead.app/mcp-server) and [OpenAPI schema](https://speedlead.app/openapi.json) for limits and versioning. The CLI uses API v1 and cannot submit leads or place calls.
